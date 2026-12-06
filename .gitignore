@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# secrets
+.env
+
+# Playwright
+test-results/
+playwright-report/
+
+# Allure
+allure-results/
+allure-report/
+
+# local notes
+qa-ts-playwright-learning-context.md
