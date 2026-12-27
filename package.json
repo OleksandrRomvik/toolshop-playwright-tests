@@ -19,5 +19,8 @@
   },
   "packageManager": "pnpm@12.26.0",
   "type": "module",
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
 }
